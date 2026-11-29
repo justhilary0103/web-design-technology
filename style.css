@@ -1,0 +1,38 @@
+body{
+    background-color:rgb(249, 249, 188);
+}
+
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(81, 81, 53);
+}
+
+h3, h4, i, .btn, .modal-title{
+    font-family:'Times New Roman', Times, serif
+}
+
+p{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+.card-img-top{
+    height: 210px;
+    object-fit: cover;
+}
+
+.carousel:hover{
+    transform:translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    border-radius: 10px;
+}
+
+.carousel-item img{
+    height: 550px;
+    object-fit: cover;
+}

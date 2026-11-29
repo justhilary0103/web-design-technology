@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8";>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0";>
+    <title>Green Innovation Expo 2026</title>
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css"> <!--jquery mobile css--> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"> <!--bootstap css-->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div data-role="page" id="index">
+        <nav class="navbar bg-dark p-3">
+            <div>
+                <a href="index.html" class="text-white text-decoration-none mx-2">Home</a>
+                <a href="register.html" class="active text-warning fw-bold text-decoration-none mx-2">Registration</a>
+            </div>
+        </nav>
+
+        <div data-role="header" class="container-fluid bg-white text-center py-3">
+            <h1 class="fw-bold">Green Innovation Expo 2026</h1>
+            <i class="text-secondary">Innovate for a Sustainable Tommorow</i>
+            <h4 class="mt-2">Organize By EcoTech Solutions Sdn Bhd</h4>
+        </div>
+
+        <div data-role="content">
+            <div class="container my-3 col-md-6">
+                <form id="regForm" novalidate>
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" class="form-control" id="name" required placeholder="e.g. Michael Scofield">
+                        <div class="invalid-feedback">Please enter your full name.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="email" required placeholder="e.g. michaelscofield@gmail.com">
+                        <div class="invalid-feedback">Please enter a valid email.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="phone" class="form-label">Phone Number</label>
+                        <input type="tel" class="form-control" id="phone" required placeholder="e.g. 0123456789" pattern="[0-9]{10,12}">
+                        <div class="invalid-feedback">Please enter a valid phone number.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="institution/organization" class="form-label">Institution/Organization</label>
+                        <input type="text" class="form-control" id="institution/organization" required placeholder="e.g. EcoTech Solutions Sdn Bhd">
+                        <div class="invalid-feedback">Please enter your institution or organization name.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="category" class="form-label">Participation Category</label>
+                        <select class="form-select" id="category" required>
+                            <option value="">Choose a participation category</option>
+                            <option>Student</option>
+                            <option>Visitor</option>
+                            <option>Industry</option>
+                        </select>
+                        <div class="invalid-feedback">Please select a participation category.</div>
+                    </div>
+
+                    <div class="my-4">
+                        <a href="index.html" class="btn btn-outline-dark mx-2">Back Home</a>
+                        <button type="submit" class="btn btn-warning">Submit</button>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+
+        <div data-role="footer" class="text-center bg-dark py-3">
+            <h4 class="text-white">Contact Us At:</h4>
+            <a href="tel:+60123456789" class="btn btn-outline-light mx-2">Call Us</a>
+            <a href="mailto:ecotechsolution@gmail.com" class="btn btn-outline-light mx-2">Email Us</a>
+            <a href="sms:+60123456789" class="btn btn-outline-light mx-2">Message Us</a>
+        </div>
+    </div>
+
+    <div class="modal" id="successModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Registration Sucessful!</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>We are looking forward to seeing you at the event.</p>
+            </div>
+            <div class="modal-footer">
+                <a href="index.html" class="btn btn-outline-dark mx-2">Back Home</a>
+                <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Close</button>
+            </div>
+            </div>
+        </div>
+    </div>
+
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script> <!--jquery-->
+        <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script> <!--jquery mobile-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+        <script>
+            
+        $(document).ready(function() {
+            $("#regForm").on("submit", function(event) {
+                event.preventDefault();
+
+                if (this.checkValidity() === false) {
+                    event.stopPropagation();
+                } else {
+                    let successModal = new bootstrap.Modal(
+                        document.getElementById('successModal')
+                    );
+                    successModal.show();
+                }
+
+                this.classList.add("was-validated");
+                });
+                
+                $("a[href='index.html']").click(function(e){
+                    e.preventDefault();
+                    $("body").fadeOut(500, function(){
+                        window.location.href = "index.html";
+                    });
+                });
+                // Fade in effect when Register first loads
+                $("body").hide().fadeIn(500);
+        });
+        </script>
+</body>
+</html>
