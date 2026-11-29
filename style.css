@@ -1,0 +1,42 @@
+#hero h1 {
+  font-weight: bold;
+  font-family:'Georgia';
+}
+
+#menu h2 {
+  color: #8A4C4C;
+  font-family:'Georgia';
+  font-weight:bold;
+}
+
+#menu{
+  background-color:#fffcc9;
+}
+
+#footer h5 {
+  font-family:'Georgia';
+}
+
+p{
+  font-family:'Times New Roman';
+}
+
+.card-title {
+  font-family:'Georgia';
+}
+
+.card-text {
+  font-family:'Times New Roman';
+}
+
+.card:hover { /* shadow & zoom */
+  transform: scale(1.05);                  /* zoom in slightly */
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);  /* add a soft shadow */
+  transition: all 0.3s ease;               /* smooth animation */
+}
+
+.btn-dark:hover{
+  background-color:grey;
+}
+
+
