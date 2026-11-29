@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">  
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+</head>
+
+<body>
+    <nav class="navbar bg-dark p-3">
+        <div>
+            <a href="home.html" class="active text-warning fw-bold text-decoration-none m-2" data-transition="fade">Home</a>
+            <a href="register.html" class="text-light text-decoration-none m-2" data-transition="slide">Registration</a>
+            <a href="about.html" class="text-light text-decoration-none m-2" data-transition="flip">About Us</a>  
+        </div>
+    </nav>
+
+<div data-role="page" id="home">
+    <div data-role="header" class="container-fluid text-center bg-white p-3">
+        <h1>Welcome to Event Registration System!</h1>
+        <i class="text-secondary">We provide assistance for different categories of registration.</i>
+    </div>
+
+    <div data-role="content">
+    <main class="container my-3">
+        <div id="carouselAutoplay" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+            <h4 class="text-center"><i>Event Gallery:</i></h4>
+            <div class="carousel-inner rounded">
+                <div class="carousel-item active">
+                    <img src="https://www.whatsonnetwork.co.uk/uploads/800x600/6636c464c2038c0455e1b25a1a8bef18.jpg" class="d-block w-100" alt="workshop">
+                </div>
+                <div class="carousel-item rounded">
+                    <img src="https://maxsupport.com.ph/assets/uploads/blogs/Seminar_(26348439707)_1.jpg" class="d-block w-100" alt="seminar">
+                </div>
+                <div class="carousel-item rounded">
+                    <img src="https://imgs.6sqft.com/wp-content/uploads/2021/07/13123945/The-Rooftop-at-Pier-17-concert.jpg" class="d-block w-100" alt="concert">
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-center m-3">
+            <a href="register.html" class="btn btn-dark mx-2" data-transition="slide">Register Now!</a>
+            <button class="btn btn-dark" data-bs-toggle="popover" data-bs-title="Limited Seats!" data-bs-content="Register before seats are gone.">Learn More</button>
+        </div>
+    </main>
+    </div>
+    
+    <div data-role="footer" class="bg-dark text-center text-light py-2">
+        <h5>Contact Us At:</h5>
+        <a href="tel:+60123456789" class="btn btn-outline-light m-2">Call Us</a>
+        <a href="mailto:eventregistration2026@gmail.com" class="btn btn-outline-light m-2">Email Us</a>
+        <a href="sms:+60123456789" class="btn btn-outline-light m-2">SMS Us</a>
+        <p>&copy; 2026 Event Registration System. All rights reserved.</p>
+    </div>
+
+</div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script> <!--jquery-->
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script> <!--jquery mobile-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script><!--bootstrap js-->
+
+    <script>
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+        const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl))
+    </script>
+</body>
+</html>

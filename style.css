@@ -1,0 +1,30 @@
+body{
+    background-color: rgba(141, 142, 143, 0.183);
+}
+
+h1,h2,h4,h5{
+    font-family:"Georgia", serif
+}
+
+.card-img-top{          
+  height: 300px;        /* fixed height for all images */
+  object-fit: cover;    /* crops nicely without stretching */
+}
+
+.carousel-item img{
+    height: 400px;
+    object-fit: cover;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+.carousel:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    border-radius: 10px;
+}
