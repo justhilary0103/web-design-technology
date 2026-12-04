@@ -8,3 +8,4 @@ Create a website named Green Expo Innovation 2026 that display different types o
 * Toggle button and modal pop-up
 * Regitration form with validity checker
 * A message that shows registration is sucessful
+#### Both pages should be support by javascript, jquery and css.
