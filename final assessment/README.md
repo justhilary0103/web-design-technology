@@ -5,6 +5,7 @@ Create a website named Green Expo Innovation 2026 that display different types o
 * Event title and brief introduction
 * Event date, time and venue
 * An image with short desription of each event in card
+* Event gallery
 * Toggle button and modal pop-up
 * Regitration form with validity checker
 * A message that shows registration is sucessful
