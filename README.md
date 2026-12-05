@@ -1,5 +1,5 @@
 # Web Design Technology
-Refers to the languages, frameworks, and visual tools used to structure, style, and add interactivity to websites. It combines HTML5 for page structure, CSS3 and styling frameworks like Bootstrap for responsive visual layouts and JavaScript for user interactivity.
+This repository contains web design assignments and practical exercises focused on developing responsive and interactive websites using various web technologies.
 ### Built with:
 * HTML (HyperText Markup Language): Defines the structure and semantic meaning of a web page using elements like headings, paragraphs, forms, links, and media. Browsers parse HTML to build the DOM (Document Object Model).
 * CSS (Cascading Style Sheets): Controls visual presentation—layout, colors, typography, spacing, and responsive behavior across screen sizes using Flexbox, Grid, and media queries.
