@@ -6,13 +6,16 @@ A multi-page event registration website designed to showcase various ongoing eve
 * CSS3: Handles website styling, layouts and responsive design.
 * JavaScript: Implements interactive elements and form validation.
 * jQuery: Simplifies event handling, animations and modal interactions.
+* 
 ## Features
-* Navigation header and contact information footer
-* Event title and brief introduction
-* Event date, time and venue
-* An image with short desription of each event in card
-* Event gallery
-* Toggle button and modal pop-up
-* Regitration form with validity checker
-* A message that shows registration is sucessful
-#### Both pages should be support by javascript, jquery and css.
+* Navigation Header
+* Contact Information Footer
+* Event Information
+* Event Cards
+* Event Gallery
+* Date, Time and Venue
+* Registeration Form
+* Registeration Confimation
+* Form Valiation
+* Toggle Button and Modal Pop-up
+* Responsive Design
