@@ -20,3 +20,6 @@ This repository contains web design assignments and practical exercises focused 
 * Responsive Layouts: Implementation of mobile-friendly layouts using CSS and Bootstrap.
 * Interactive Elements: Integration of JavaScript and jQuery for dynamic website functionality.
 * UI Components: Utilisation of pre-built components such as navigation bars, forms, buttons and page layouts.
+
+## Learning Outcomes
+Through this project, I gained basic knowledge of web development and learned how HTML, CSS and JavaScript work together.
