@@ -23,13 +23,13 @@ The projects focus on front-end web development, including website structure, st
 web-design-technology/
 │
 ├── practical-work-1/
-│   └── Practical Work 1 codes and styling
+│   └── Practical Work 1 source code and styling files
 │
 ├── practical-work-2/
-│   └── Practical Work 2 codes and styling
+│   └── Practical Work 2 source code and styling files
 │
 ├── final-assessment/
-│   └── Final Assessment codes, styling, images
+│   └── Final Assessment source code, styling files, images
 │
 └── README.md
 ```
