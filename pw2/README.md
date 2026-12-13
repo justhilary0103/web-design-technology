@@ -6,7 +6,7 @@ A multi-page event registration website designed to showcase various ongoing eve
 * CSS3: Handles website styling, layouts and responsive design.
 * JavaScript: Implements interactive elements and form validation.
 * jQuery: Simplifies event handling, animations and modal interactions.
-* 
+
 ## Features
 * Navigation Header
 * Contact Information Footer
