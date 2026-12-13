@@ -52,7 +52,6 @@ web-design-technology/
 - Practise implementing interactive website features.
 - Improve website design and development skills.
 
-
 ## Learning Outcomes
 Through this project, I gained basic knowledge of web development and learned how HTML, CSS and JavaScript work together.
 
